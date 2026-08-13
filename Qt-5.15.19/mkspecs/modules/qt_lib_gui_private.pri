@@ -1,0 +1,17 @@
+QT.gui_private.VERSION = 5.15.19
+QT.gui_private.name = QtGui
+QT.gui_private.module =
+QT.gui_private.libs = $$QT_MODULE_LIB_BASE
+QT.gui_private.includes = $$QT_MODULE_INCLUDE_BASE/QtGui/5.15.19 $$QT_MODULE_INCLUDE_BASE/QtGui/5.15.19/QtGui
+QT.gui_private.frameworks =
+QT.gui_private.depends = core_private gui
+QT.gui_private.uses =
+QT.gui_private.module_config = v2 staticlib internal_module
+QT.gui_private.enabled_features = drm_atomic evdev freetype gif imageio-text-loading jpeg kms linuxfb multiprocess png raster-64bit tuiotouch vkgen vnc xlib xkbcommon
+QT.gui_private.disabled_features = accessibility-atspi-bridge angle_d3d11_qdtd direct2d direct2d1_1 dxgi direct3d11 direct3d11_1 direct3d9 directfb dxgi1_2 dxguid egl egl_x11 eglfs eglfs_brcm eglfs_egldevice eglfs_gbm eglfs_mali eglfs_openwfd eglfs_rcar eglfs_viv eglfs_viv_wl eglfs_vsp2 eglfs_x11 fontconfig harfbuzz ico integrityfb integrityhid libinput libinput-axis-api mtdev system-freetype system-harfbuzz system-jpeg system-png xcb tslib vsp2 xcb-xlib xkbcommon-x11
+QMAKE_INCDIR_DRM = /usr/include/libdrm
+QMAKE_LIBS_DRM = -ldrm
+QMAKE_LIBS_GBM = -lgbm
+QMAKE_LIBS_XCB = -lxcb
+QMAKE_LIBS_XLIB = -lXext -lX11 -lm
+QMAKE_LIBS_XKBCOMMON = -lxkbcommon
